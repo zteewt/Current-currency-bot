@@ -1,0 +1,4 @@
+quick_test.py
+/.venv
+*.pyc
+.env
